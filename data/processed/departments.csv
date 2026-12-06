@@ -1,0 +1,7 @@
+department_id,department_name,risk_multiplier
+D01,Receiving,1.1
+D02,Stowing,1.4
+D03,Picking,1.3
+D04,Packing,0.8
+D05,Dispatch,1.0
+D06,Maintenance,1.5

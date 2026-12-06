@@ -1,0 +1,5 @@
+dataset,issue,affected_records,treatment
+incidents,Exact duplicate records,106,Removed
+incidents,Missing root cause,212,Categorised as Unknown
+incidents,Inconsistent incident formatting,318,Standardised categorical values
+work_hours,Missing working hours,394,Group median hours per employee imputation

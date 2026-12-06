@@ -1,0 +1,9 @@
+dataset,raw_records,processed_records,database_records,removed_records,status
+corrective_actions,8000,8000,8000,0,Passed
+departments,6,6,6,0,Passed
+facilities,30,30,30,0,Passed
+incidents,10722,10616,10616,106,Passed
+inspections,6000,6000,6000,0,Passed
+shifts,3,3,3,0,Passed
+training,25000,25000,25000,0,Passed
+work_hours,394200,394200,394200,0,Passed

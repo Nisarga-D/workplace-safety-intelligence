@@ -1,0 +1,4 @@
+shift_id,shift_name,risk_multiplier
+S01,Morning,0.9
+S02,Evening,1.0
+S03,Night,1.35

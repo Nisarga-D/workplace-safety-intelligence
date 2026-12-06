@@ -1,0 +1,9 @@
+dataset,total_rows,total_columns,duplicate_rows,duplicate_primary_keys,missing_cells,missing_percentage
+corrective_actions,8000,9,0,0,1621,2.2514
+departments,6,3,0,0,0,0.0
+facilities,30,5,0,0,0,0.0
+incidents,10722,11,106,106,216,0.1831
+inspections,6000,7,0,0,0,0.0
+shifts,3,3,0,0,0,0.0
+training,25000,7,0,0,3062,1.7497
+work_hours,394200,6,0,0,394,0.0167
